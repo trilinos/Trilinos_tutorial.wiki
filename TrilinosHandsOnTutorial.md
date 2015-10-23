@@ -40,6 +40,8 @@
 * VM [setup instructions](http://www.paratools.com/HPCLinux) from ParaTools
 
 ### **WebTrilinos**: Web interface to edit, build, and run C++ code ###
+  * [Click here](http://trilinos.csbsju.edu/WebTrilinosMPI-shared-12.2/c++/index.html) to access WebTrilinos (Trilinos version 12.2 C++ API).
+  * [Click here](http://trilinos.csbsju.edu/WebTrilinosMPI-shared-12.2/index.html) to access WebTrilinos (Trilinos version 12.2, General access).
   * [Click here](http://trilinos.csbsju.edu/WebTrilinosMPI-shared-12.0/c++/index.html) to access WebTrilinos (Trilinos version 12.0 C++ API).
   * [Click here](http://trilinos.csbsju.edu/WebTrilinosMPI-shared-12.0/index.html) to access WebTrilinos (Trilinos version 12.0, General access).
   * [Click here](http://trilinos.csbsju.edu/WebTrilinosMPI-OpenMP-shared-11.14/c++/index.html) to access WebTrilinos (Trilinos version 11.14).
@@ -50,6 +52,7 @@
     * Use Ctrl+A to highlight all the example code, Ctrl+C to copy it, and Ctrl+V to paste it in the WebTrilinos window.
     * You can't read or write files, but you can embed input data in your program as a string.
   * WebTrilinos is installed on a server at St. John's University, MN.
+  * [Instructions](https://docs.google.com/document/d/13hZVrPdVrqu33VU6v6CSsNQZtd6hBp6e0VC1gWONyKY/edit?usp=sharing) for running WebTrilinos through a [Docker](https://www.docker.com) Container (this effort is currently experimental).
 
 ### MueLu virtual machine (VM) ###
 
