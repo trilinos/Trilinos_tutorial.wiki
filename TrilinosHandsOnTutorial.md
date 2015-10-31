@@ -9,17 +9,6 @@
 
 ## Options for running examples ##
 
-###  HPCLinux virtual machine (VM) ###
-
-* HPCLinux VM with same build environment as the student shell accounts
-* We won"t cover this today, but you can download it and try it at home
-* *NOTE*: The VM file is *QUITE LARGE* (11116475904 bytes)
-* Download locations:
-* [University of Oregon (HTTP)](http://tau.uoregon.edu/livedvd/latest.ova)
-* [ParaTools, Inc. (FTP)](ftp://paratools08.rrp.net/hpclinux/latest.ova)
-* wopr.nic.uoregon.edu:~livetau/HPCLinux_June14.2.ova
-* VM [setup instructions](http://www.paratools.com/HPCLinux) from ParaTools
-
 ### **WebTrilinos**: Web interface to edit, build, and run C++ code ###
   * [Click here](http://trilinos.csbsju.edu/WebTrilinosMPI-shared-12.2/c++/index.html) to access WebTrilinos (Trilinos version 12.2 C++ API).
   * [Click here](http://trilinos.csbsju.edu/WebTrilinosMPI-shared-12.2/index.html) to access WebTrilinos (Trilinos version 12.2, General access).
@@ -34,6 +23,17 @@
     * You can't read or write files, but you can embed input data in your program as a string.
   * WebTrilinos is installed on a server at St. John's University, MN.
   * [Instructions](https://docs.google.com/document/d/13hZVrPdVrqu33VU6v6CSsNQZtd6hBp6e0VC1gWONyKY/edit?usp=sharing) for running WebTrilinos through a [Docker](https://www.docker.com) Container (this effort is currently experimental).
+
+###  HPCLinux virtual machine (VM) ###
+
+* HPCLinux VM with same build environment as the student shell accounts
+* We won"t cover this today, but you can download it and try it at home
+* *NOTE*: The VM file is *QUITE LARGE* (11116475904 bytes)
+* Download locations:
+* [University of Oregon (HTTP)](http://tau.uoregon.edu/livedvd/latest.ova)
+* [ParaTools, Inc. (FTP)](ftp://paratools08.rrp.net/hpclinux/latest.ova)
+* wopr.nic.uoregon.edu:~livetau/HPCLinux_June14.2.ova
+* VM [setup instructions](http://www.paratools.com/HPCLinux) from ParaTools
 
 ### MueLu virtual machine (VM) ###
 
