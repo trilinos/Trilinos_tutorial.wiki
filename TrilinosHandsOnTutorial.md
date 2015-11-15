@@ -98,7 +98,7 @@ Once you have built and installed Trilinos, you may build your program with Tril
     * [Advanced exercise](Tpetra_Exercises_Advanced_CrsMatrix_ExplicitTranspose): Learn how to compute the explicit transpose of a sparse matrix.
   1. **Learn how to solve linear systems using the [Belos](http://trilinos.org/packages/belos) package of iterative linear solvers, and the [Ifpack2](http://trilinos.org/packages/ifpack2) package of preconditioners**
     * [Create an Ifpack2 preconditioner](Ifpack2CreatePreconditioner)
-    * [Solve a linear system using Belos and Ifpack2](Tpetra_Belos_CreateSolver)
+    * [TODO: Update for Trilinos 12.0 and later: Solve a linear system using Belos and Ifpack2](Tpetra_Belos_CreateSolver)
 
 ## Examples illustrating the Epetra-based solver stack ##
 
