@@ -56,7 +56,7 @@ Please read the BuildScript page to learn how to set Trilinos' build configurati
   1. Run `make` and `make install`.  You may specify the `-j <N>` flag for a parallel build.
 
 Once you have built and installed Trilinos, you may build your program with Trilinos.  You have two options: use CMake, or use a Makefile.
-  * CMake: See [our example](https://code.google.com/p/trilinos/wiki/CMakeFindPackageTrilinosExample)
+  * CMake: See [our example](CMakeFindPackageTrilinosExample)
   * Makefile
     1. Get an example Makefile from [here](http://trilinos.org/oldsite/Export_Makefile_example.txt).
       * Learn about the Makefile and the Makefile.export system [here](http://trilinos.org/oldsite/Export_Makefile.txt).
