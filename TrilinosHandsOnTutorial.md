@@ -55,7 +55,7 @@ Please read the BuildScript page to learn how to set Trilinos' build configurati
     * [CMake](http://www.cmake.org/cmake/resources/software.html) version >= 2.8
     * BLAS and LAPACK libraries
     * MPI (Message Passing Interface) (optional)
-  1. Download [Trilinos](http://trilinos.org/download)
+  1. Download [Trilinos](http://trilinos.org/download) or fork from [GitHub](https://github.com/trilinos/Trilinos).
   1. Find a configuration script suitable for your system.
   1. Copy the script into your build directory and modify it if necessary.
     * You may modify the script by hand, use the CMake graphical user interface, or use the console-based interface `ccmake`.
