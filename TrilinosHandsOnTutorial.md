@@ -24,6 +24,13 @@
   * WebTrilinos is installed on a server at St. John's University, MN.
   * [Instructions](https://docs.google.com/document/d/13hZVrPdVrqu33VU6v6CSsNQZtd6hBp6e0VC1gWONyKY/edit?usp=sharing) for running WebTrilinos through a [Docker](https://www.docker.com) Container (this effort is currently experimental).
 
+###  Docker Image ###
+
+* WebTrilinos is available as a Docker Image. 
+* If you have used Docker before, this may be the best approach to using the Trilinos tutorial.
+* [Instructions for getting started with Docker and the WebTrilinos Image] (https://docs.google.com/document/d/13hZVrPdVrqu33VU6v6CSsNQZtd6hBp6e0VC1gWONyKY/edit)
+* [Download](https://hub.docker.com/r/sjdeal/webtrilinos/) WebTrilinos from Docker Hub.
+
 ###  HPCLinux virtual machine (VM) ###
 
 * HPCLinux VM with same build environment as the student shell accounts
