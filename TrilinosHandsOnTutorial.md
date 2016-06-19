@@ -9,7 +9,7 @@
 
 ## Options for running examples ##
 
-### **WebTrilinos**: Web interface to edit, build, and run C++ code ###
+### **WebTrilinos** Portal: Web interface to edit, build, and run C++ code ###
   * [Click here](http://trilinos.csbsju.edu/WebTrilinosMPI-shared-12.2/c++/index.html) to access WebTrilinos (Trilinos version 12.2 C++ API).
   * [Click here](http://trilinos.csbsju.edu/WebTrilinosMPI-shared-12.2/index.html) to access WebTrilinos (Trilinos version 12.2, General access).
   * This page gives you a text box in which you can paste, type, or edit C++ code.
@@ -19,7 +19,7 @@
     * You can't read or write files, but you can embed input data in your program as a string.
   * WebTrilinos is installed on a server at St. John's University, MN.
 
-###  Docker Image ###
+###  WebTrilinos Docker Image ###
 
 * WebTrilinos is available as a Docker Image. 
 * If you have used Docker before, this may be the best approach to using the Trilinos tutorial.
