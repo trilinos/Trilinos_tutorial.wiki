@@ -68,7 +68,8 @@ The recorded lectures, slides and programming examples are available from the se
 
 ## Examples illustrating the Tpetra-based solver stack ##
 
-  1. **Learn how to create and use [Tpetra](https://trilinos.github.io/tpetra.html) dense and sparse linear algebra objects.**
+1. **Learn how to create and use [Tpetra](https://trilinos.github.io/tpetra.html) dense and sparse linear algebra objects.**
+
     * [Lesson 1](http://trilinos.org/docs/dev/packages/tpetra/doc/html/Tpetra_Lesson01.html): "Hello world!"  Learn different ways to initialize MPI (or not) and pass an MPI communicator to Tpetra.
     * [Lesson 2](http://trilinos.org/docs/dev/packages/tpetra/doc/html/Tpetra_Lesson02.html): Learn how to make a Tpetra vector, given a communicator from Lesson 1.
     * [Lesson 3](http://trilinos.org/docs/dev/packages/tpetra/doc/html/Tpetra_Lesson03.html): Learn how to implement a simple numerical algorithm (the power method) using Tpetra sparse matrices and vectors.
