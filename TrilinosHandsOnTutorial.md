@@ -60,7 +60,9 @@ The recorded lectures, slides and programming examples are available from the se
     * [Lesson 3](KokkosTutorial03): Learn how to createa simple view.
     * [Lesson 4](KokkosTutorial04): Learn the basic of memory spaces.
     * [Lesson 5](KokkosTutorial05): Learn how to use atomics.
-  1. **Learn how to create and use [Kokkos](https://trilinos.github.io/kokkos.html) with [Tpetra](https://trilinos.github.io/tpetra.html).**
+
+1. **Learn how to create and use [Kokkos](https://trilinos.github.io/kokkos.html) with [Tpetra](https://trilinos.github.io/tpetra.html).**
+
     * [Lesson 1](KokkosExample01): Learn how to initialize Kokkos.
     * [Lesson 2](KokkosExample02): Learn how to write a simple parallel for loop.
     * [Lesson 3](KokkosExample03): Learn how to construct a local tridiagonal matrix using a thread-parallel approach.
@@ -77,7 +79,9 @@ The recorded lectures, slides and programming examples are available from the se
     * [Lesson 4](http://trilinos.org/docs/dev/packages/tpetra/doc/html/Tpetra_Lesson04.html): Learn different ways to construct a Tpetra sparse matrix.
     * [Lesson 5](http://trilinos.org/docs/dev/packages/tpetra/doc/html/Tpetra_Lesson05.html): Learn how to migrate data in a Tpetra object between two different parallel data distributions.
     * [Advanced exercise](Tpetra_Exercises_Advanced_CrsMatrix_ExplicitTranspose): Learn how to compute the explicit transpose of a sparse matrix.
-  1. **Learn how to solve linear systems using the [Belos](https://trilinos.github.io/belos.html) package of iterative linear solvers, and the [Ifpack2](https://trilinos.github.io/ifpack2.html) package of preconditioners**
+
+1. **Learn how to solve linear systems using the [Belos](https://trilinos.github.io/belos.html) package of iterative linear solvers, and the [Ifpack2](https://trilinos.github.io/ifpack2.html) package of preconditioners**
+
     * [Create an Ifpack2 preconditioner](Ifpack2CreatePreconditioner)
     * [TODO: Update for Trilinos 12.0 and later: Solve a linear system using Belos and Ifpack2](Tpetra_Belos_CreateSolver)
 
@@ -177,11 +181,13 @@ The Zoltan developers generously contributed a [hands-on tutorial](ZoltanHandsOn
 
 ## Examples illustrating other packages ##
 
-  1. **[PyTrilinos](https://trilinos.github.io/pytrilinos.html) tutorial materials.**
+1. **[PyTrilinos](https://trilinos.github.io/pytrilinos.html) tutorial materials.**
+
     * [PyTrilinos tutorial slides](http://trilinos.org/oldsite/packages/pytrilinos/PyTrilinosTutorial.pdf)
     * [WebTrilinos for Python](https://www.users.csbsju.edu/trilinos/WebTrilinosMPI/python/index.html)
     * [Solve a simple 2D Laplace problem using PyTrilinos](PyTrilinosExample)
-  1. **Learn how to use utilities in the [Teuchos](https://trilinos.github.io/teuchos.html) package.**
+1. **Learn how to use utilities in the [Teuchos](https://trilinos.github.io/teuchos.html) package.**
+
     * **Basic Support Tools**
       * [Build a parameter list (used to pass parameters to all Trilinos packages).](TeuchosPL)
       * [Build a reference-counted pointer (used to eliminate memory leak issues in most Trilinos packages).](TeuchosRCP)
