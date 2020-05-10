@@ -51,7 +51,8 @@ The recorded lectures, slides and programming examples are available from the se
 
 > If using cmake to build your own application on an installed trilinos, use the top level [CMakeLists.txt](CMakeLists_Kokkos01) and create two subdirectories for the examples below with the files [CMakeLists.txt file](CMakeLists_Kokkos02) for KokkosBasic directory and [CMakeLists.txt file](CMakeLists_Kokkos03) for KokkosTpetra directory.
 
-  1. **Learn the basics of [Kokkos](https://trilinos.github.io/kokkos.html)**
+1. **Learn the basics of [Kokkos](https://trilinos.github.io/kokkos.html)**
+
     * [Lesson 1a](KokkosTutorial01): Learn how to Initialize Kokkos using functors.
     * [Lesson 1b](KokkosTutorial01b): Learn how to Initialize Kokkos using lambdas.
     * [Lesson 2a](KokkosTutorial02): Learn how to perform a reduction using functors.
