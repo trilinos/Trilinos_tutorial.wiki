@@ -2,29 +2,31 @@
 
 ## Reference and tutorial material ##
 
-  * [Trilinos website](http://trilinos.org) (click on logo above)
-  * Each Trilinos package has [Doxygen documentation](http://trilinos.org/packages/).
-  * [Trilinos "Getting Started"](http://trilinos.org/?page_id=95) page.
+  * [Trilinos website](https://trilinos.github.io)
+  * Each Trilinos package has [Doxygen documentation](https://trilinos.github.io/packages.html).
+  * [Trilinos "Getting Started"](https://trilinos.github.io/getting_started.html) page.
   * See links below to slides and video recordings of tutorials from previous Trilinos User Group meetings.
 
-## Options for running examples ##
+### Argonne Training Program on Extreme-scale Scientific Computing (ATPESC) Tutorial ###
+
+Presently, the most recent tutorial on Trilinos capabilities is from the Summer 2019 ATPESC tutorial.
+
+The recorded lectures, slides and programming examples are available from the session [Krylov Solvers and Preconditioning with hands-on examples using Trilinos](https://extremecomputingtraining.anl.gov/sessions/presentation-krylov-solvers-and-preconditioning-with-hands-on-examples-using-trilinos/)
 
 ### **WebTrilinos** Portal: Web interface to edit, build, and run C++ code ###
-  * [Click here](http://trilinos.csbsju.edu/WebTrilinosMPI-shared-12.2/c++/index.html) to access WebTrilinos (Trilinos version 12.2 C++ API).
-  * [Click here](http://trilinos.csbsju.edu/WebTrilinosMPI-shared-12.2/index.html) to access WebTrilinos (Trilinos version 12.2, General access).
-  * This page gives you a text box in which you can paste, type, or edit C++ code.
-    * That code will compile and link against a recent release of Trilinos, and run.
-    * The web page will show you the resulting output.
-    * Use Ctrl+A to highlight all the example code, Ctrl+C to copy it, and Ctrl+V to paste it in the WebTrilinos window.
-    * You can't read or write files, but you can embed input data in your program as a string.
-  * WebTrilinos is installed on a server at St. John's University, MN.
 
-###  WebTrilinos Docker Image ###
+* **Note:** Useful for the Epetra-based Trilinos stack.  Not up to date for Tpetra-based solvers (Tpetra is the newest generation of Trilinos data services based on Kokkos, providing support for multi-core, many-core and accelerated architectures).
+* WebTrilinos provides source code copy-paste of simple driver programs, compilation and linking against a pre-built copy of Trilinos and execution of the generated executable within the browser window.  This approach to use Trilinos can be particularly useful in tutorial settings since, once the browser window is launched, working with Trilinos becomes much simpler and interactive.
 
-* WebTrilinos is available as a Docker Image. 
-* If you have used Docker before, this may be the best approach to using the Trilinos tutorial.
-* [Instructions for getting started with Docker and the WebTrilinos Image] (https://docs.google.com/document/d/13hZVrPdVrqu33VU6v6CSsNQZtd6hBp6e0VC1gWONyKY/edit)
+* WebTrilinos is available as a Docker Image.  Presently, this image is usable but not current for Tpetra-based Trilinos capabilities.
+* [Instructions for getting started with Docker and the WebTrilinos Image](https://docs.google.com/document/d/13hZVrPdVrqu33VU6v6CSsNQZtd6hBp6e0VC1gWONyKY/edit)
 * [Download](https://hub.docker.com/r/sjdeal/webtrilinos/) WebTrilinos from Docker Hub.
+
+* Once WebTrilinos is running in your browser, you will see a text box in which you can paste, type, or edit C++ code.
+  * That code will compile and link against a recent release of Trilinos, and run.
+  * The web page will show you the resulting output.
+  * Use Ctrl+A to highlight all the example code, Ctrl+C to copy it, and Ctrl+V to paste it in the WebTrilinos window.
+    * You can't read or write files, but you can embed input data in your program as a string.
 
 ###  HPCLinux virtual machine (VM) ###
 
@@ -39,42 +41,17 @@
 
 ### MueLu virtual machine (VM) ###
 
-  * VM and accompanying PDF delivering the [MueLu tutorial](http://trilinos.org/packages/muelu/muelu-tutorial/)
+  * VM and accompanying PDF delivering the [MueLu tutorial](https://trilinos.github.io/muelu_tutorial.html)
 
 ### Build Trilinos yourself on your computer ###
 
-Please read the BuildScript page to learn how to set Trilinos' build configuration options.
-
-  1. Prerequisites
-    * C++ and C compiler
-    * [CMake](http://www.cmake.org/cmake/resources/software.html) version >= 2.8
-    * BLAS and LAPACK libraries
-    * MPI (Message Passing Interface) (optional)
-  1. Download [Trilinos](http://trilinos.org/download) or fork from [GitHub](https://github.com/trilinos/Trilinos).
-  1. Find a configuration script suitable for your system.
-  1. Copy the script into your build directory and modify it if necessary.
-    * You may modify the script by hand, use the CMake graphical user interface, or use the console-based interface `ccmake`.
-  1. Use the script to run CMake.
-  1. Run `make` and `make install`.  You may specify the `-j <N>` flag for a parallel build.
-
-Once you have built and installed Trilinos, you may build your program with Trilinos.  You have two options: use CMake, or use a Makefile.
-  * CMake: See [our example](CMakeFindPackageTrilinosExample)
-  * Makefile
-    1. Get an example Makefile from [here](http://trilinos.org/oldsite/Export_Makefile_example.txt).
-      * Learn about the Makefile and the Makefile.export system [here](http://trilinos.org/oldsite/Export_Makefile.txt).
-      * You can find the Makefile.export.package\_name files once you have built and installed Trilinos.
-      * They will be in the include directory of your installation directory.
-      * Example: `TrilinosInstall/include/Makefile.export.Epetra`.
-    1. Customize the Makefile to your situation.
-      * The example Makefile uses only the Epetra package, but `Makefile.export.$PACKAGE_NAME` files are available for all packages.
-      * You may also include `Makefile.export.Trilinos` to get all Trilinos packages.
-    1. Add your code into a file called main.cpp and build away!
+* You can build your own local copy of Trilinos.  This is not a recommended approach for a first-time user, unless you are very familiar with complex software installation processes.  While we strive to make Trilinos easier to install, it is relatively difficult to install compared to other software you have probably used.  Instructions for installation are on the [Getting Started](https://trilinos.github.io/getting_started.html) page.
 
 ## Examples illustrating Kokkos thread-scalable expressions to generate Tpetra objects ##
 
 > If using cmake to build your own application on an installed trilinos, use the top level [CMakeLists.txt](CMakeLists_Kokkos01) and create two subdirectories for the examples below with the files [CMakeLists.txt file](CMakeLists_Kokkos02) for KokkosBasic directory and [CMakeLists.txt file](CMakeLists_Kokkos03) for KokkosTpetra directory.
 
-  1. **Learn the basics of [Kokkos](http://trilinos.org/packages/kokkos)**
+  1. **Learn the basics of [Kokkos](https://trilinos.github.io/kokkos.html)**
     * [Lesson 1a](KokkosTutorial01): Learn how to Initialize Kokkos using functors.
     * [Lesson 1b](KokkosTutorial01b): Learn how to Initialize Kokkos using lambdas.
     * [Lesson 2a](KokkosTutorial02): Learn how to perform a reduction using functors.
@@ -82,7 +59,7 @@ Once you have built and installed Trilinos, you may build your program with Tril
     * [Lesson 3](KokkosTutorial03): Learn how to createa simple view.
     * [Lesson 4](KokkosTutorial04): Learn the basic of memory spaces.
     * [Lesson 5](KokkosTutorial05): Learn how to use atomics.
-  1. **Learn how to create and use [Kokkos](http://trilinos.org/packages/kokkos) with [Tpetra](http://trilinos.org/packages/tpetra).**
+  1. **Learn how to create and use [Kokkos](https://trilinos.github.io/kokkos.html) with [Tpetra](https://trilinos.github.io/tpetra.html).**
     * [Lesson 1](KokkosExample01): Learn how to initialize Kokkos.
     * [Lesson 2](KokkosExample02): Learn how to write a simple parallel for loop.
     * [Lesson 3](KokkosExample03): Learn how to construct a local tridiagonal matrix using a thread-parallel approach.
@@ -91,14 +68,14 @@ Once you have built and installed Trilinos, you may build your program with Tril
 
 ## Examples illustrating the Tpetra-based solver stack ##
 
-  1. **Learn how to create and use [Tpetra](http://trilinos.org/packages/tpetra) dense and sparse linear algebra objects.**
+  1. **Learn how to create and use [Tpetra](https://trilinos.github.io/tpetra.html) dense and sparse linear algebra objects.**
     * [Lesson 1](http://trilinos.org/docs/dev/packages/tpetra/doc/html/Tpetra_Lesson01.html): "Hello world!"  Learn different ways to initialize MPI (or not) and pass an MPI communicator to Tpetra.
     * [Lesson 2](http://trilinos.org/docs/dev/packages/tpetra/doc/html/Tpetra_Lesson02.html): Learn how to make a Tpetra vector, given a communicator from Lesson 1.
     * [Lesson 3](http://trilinos.org/docs/dev/packages/tpetra/doc/html/Tpetra_Lesson03.html): Learn how to implement a simple numerical algorithm (the power method) using Tpetra sparse matrices and vectors.
     * [Lesson 4](http://trilinos.org/docs/dev/packages/tpetra/doc/html/Tpetra_Lesson04.html): Learn different ways to construct a Tpetra sparse matrix.
     * [Lesson 5](http://trilinos.org/docs/dev/packages/tpetra/doc/html/Tpetra_Lesson05.html): Learn how to migrate data in a Tpetra object between two different parallel data distributions.
     * [Advanced exercise](Tpetra_Exercises_Advanced_CrsMatrix_ExplicitTranspose): Learn how to compute the explicit transpose of a sparse matrix.
-  1. **Learn how to solve linear systems using the [Belos](http://trilinos.org/packages/belos) package of iterative linear solvers, and the [Ifpack2](http://trilinos.org/packages/ifpack2) package of preconditioners**
+  1. **Learn how to solve linear systems using the [Belos](https://trilinos.github.io/belos.html) package of iterative linear solvers, and the [Ifpack2](https://trilinos.github.io/ifpack2.html) package of preconditioners**
     * [Create an Ifpack2 preconditioner](Ifpack2CreatePreconditioner)
     * [TODO: Update for Trilinos 12.0 and later: Solve a linear system using Belos and Ifpack2](Tpetra_Belos_CreateSolver)
 
@@ -111,12 +88,12 @@ Once you have built and installed Trilinos, you may build your program with Tril
   * [Lesson 4](EpetraLesson04): Learn different ways to construct an Epetra sparse matrix.
   * [Lesson 5](EpetraLesson05): Learn how to migrate data in an Epetra object between two different parallel data distributions.
 
-### Generate test linear systems using the [Galeri](http://trilinos.sandia.gov/packages/galeri) package ###
+### Generate test linear systems using the [Galeri](https://trilinos.github.io/galeri.html) package ###
 
   * [Generate a matrix, discretized 2D Laplacian on a Cartesian grid.](GaleriLinearSystem)
   * Try generating matrices for some different operators.  The list of supported operators is [here](http://trilinos.org/docs/dev/packages/galeri/doc/html/gl_GalleryCrsMatrix.html).
 
-### Create an algebraic preconditioner using the [Ifpack](http://trilinos.org/packages/ifpack) package ###
+### Create an algebraic preconditioner using the [Ifpack](https://trilinos.github.io/ifpack.html) package ###
 
   * [Create a preconditioner using the Ifpack preconditioner factory.](IfpackFactory)
   * Try generating different preconditioners:
@@ -125,14 +102,14 @@ Once you have built and installed Trilinos, you may build your program with Tril
 
 ### Solve a linear system using Amesos ###
 
-The [Amesos](http://trilinos.org/packages/amesos) package
+The [Amesos](https://trilinos.github.io/amesos.html) package
 implements direct linear solvers.  It wraps provides one native sparse direct solver called KLU and provides access to other community sparse direct solvers such as [SuperLU](http://crd-legacy.lbl.gov/~xiaoye/SuperLU/).  Amesos accepts Epetra data objects like any Trilinos solver.
 
 **[Solve a linear system using Amesos with SuperLU](AmesosSuperLU)**
 
 ### Solve a linear system using AztecOO ###
 
-The [AztecOO](http://trilinos.org/packages/aztecoo) package
+The [AztecOO](https://trilinos.github.io/aztecoo.html) package
 implements iterative linear solvers.  It wraps an earlier library
 which provided its own linear algebra implementation.  !AztecOO can
 also work with Epetra matrices and vectors, and any preconditioner
@@ -143,19 +120,19 @@ preconditioners.
 
 ### Solve a linear system using ML and AztecOO ###
 
-The [ML](http://trilinos.org/packages/ml) package implements
+The [ML](https://trilinos.github.io/ml.html) package implements
 multilevel solvers, including algebraic multigrid.  You may use ML's
 solvers as preconditioners if you like; this is the way most of our
 users use ML.  The following examples show how to do this with the
 iterative linear solvers provided by the
-[AztecOO](http://trilinos.org/packages/aztecoo/) package.
+[AztecOO](https://trilinos.github.io/aztecoo.html) package.
 
   * [Use ML as a black-box preconditioner with AztecOO](MLAztecOO)
   * [Use ML as a preconditioner with AztecOO, but set some multigrid options](MLAztecOO2)
 
 ### Solve a linear system using Belos ###
 
-The [Belos](http://trilinos.org/packages/belos) package
+The [Belos](https://trilinos.github.io/belos.html) package
 implements iterative linear solvers.  Unlike AztecOO, Belos can work
 with just about any linear algebra implementation.  Belos also
 provides block solvers and other algorithmic optimizations, like
@@ -167,14 +144,14 @@ linear algebra implementations.
 
 ### Solve a nonlinear system using NOX ###
 
-The [NOX](http://trilinos.org/packages/nox) package implements iterative nonlinear solvers.
+The [NOX](https://trilinos.github.io/nox.html) package implements iterative nonlinear solvers.
 
   * [Example 1: Newton's method](NOXNewton)
   * [Example 2: Newton's method](NOXNewton2)
 
 ### Solve eigenvalue problems using Anasazi ###
 
-The [Anasazi](http://trilinos.org/packages/anasazi) package
+The [Anasazi](https://trilinos.github.io/anasazi.html) package
 implements several different iterative solvers for both standard (A x
 = \lambda x) and generalized (K x = \lambda M x) eigenvalue problems.
 The first two examples show the simple use case of finding a few of
@@ -198,11 +175,11 @@ The Zoltan developers generously contributed a [hands-on tutorial](ZoltanHandsOn
 
 ## Examples illustrating other packages ##
 
-  1. **[PyTrilinos](http://trilinos.org/packages/pytrilinos) tutorial materials.**
+  1. **[PyTrilinos](https://trilinos.github.io/pytrilinos.html) tutorial materials.**
     * [PyTrilinos tutorial slides](http://trilinos.org/oldsite/packages/pytrilinos/PyTrilinosTutorial.pdf)
     * [WebTrilinos for Python](https://www.users.csbsju.edu/trilinos/WebTrilinosMPI/python/index.html)
     * [Solve a simple 2D Laplace problem using PyTrilinos](PyTrilinosExample)
-  1. **Learn how to use utilities in the [Teuchos](http://trilinos.sandia.gov/packages/teuchos) package.**
+  1. **Learn how to use utilities in the [Teuchos](https://trilinos.github.io/teuchos.html) package.**
     * **Basic Support Tools**
       * [Build a parameter list (used to pass parameters to all Trilinos packages).](TeuchosPL)
       * [Build a reference-counted pointer (used to eliminate memory leak issues in most Trilinos packages).](TeuchosRCP)
@@ -215,21 +192,12 @@ The Zoltan developers generously contributed a [hands-on tutorial](ZoltanHandsOn
 
 ## Other examples ##
 
-Some examples don't work with the web tutorial, since they read from files.  You can try them out by downloading Trilinos and looking in the examples in the source tree.  For example, the [Intrepid](http://trilinos.org/packages/intrepid) discretizations package has examples in the `packages/trilinoscouplings/examples/scaling/` directory.  The following might be of interest:
+Some examples don't work with the web tutorial, since they read from files.  You can try them out by downloading Trilinos and looking in the examples in the source tree.  For example, the [Intrepid](https://trilinos.github.io/intrepid.html) discretizations package has examples in the `packages/trilinoscouplings/examples/scaling/` directory.  The following might be of interest:
   * example\_CurlLSFEM.cpp: driver for solving div-curl first order system in 3D with tangential boundary condition using curl-conforming elements
   * example\_DivLSFEM.cpp: driver for the same system with normal boundary condition and div-conforming elements
   * example\_Poisson.cpp: solving the Poisson equation using a Galerkin finite element method
 
 ## Learning more: ##
 
-  * Web sites of Trilinos User Group meetings
-    * [2015](https://trilinos.org/community/events/trilinos-user-group-meeting-2015/)
-    * [2014](https://trilinos.org/community/events/trilinos-user-group-meeting-2014/)
-    * [2013](http://trilinos.org/community/events/trilinos-user-group-2013/)
-    * [2012](http://trilinos.org/community/events/trilinos-user-group-meeting-2012/)
-    * [2011](http://trilinos.org/community/events/trilinos-user-group-meeting-2011/)
-    * [2010](http://trilinos.org/community/events/trilinos-user-group-meeting-2010/)
-    * [2009](http://trilinos.org/community/events/trilinos-user-group-meeting-2009/)
-    * [2008](http://trilinos.org/community/events/trilinos-user-group-meeting-2008/)
-    * [2007](http://trilinos.org/community/events/trilinos-user-group-meeting-2007/)
-  * [Mail lists.](http://trilinos.org/community/mail-lists/)
+  * [Past Trilinos Events](https://trilinos.github.io/events.html)  
+  * [Mail lists](https://trilinos.github.io/mail_lists.html)
