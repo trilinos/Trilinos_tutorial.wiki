@@ -11,7 +11,9 @@
 
 Presently, the most recent tutorial on Trilinos capabilities is from the Summer 2019 ATPESC tutorial.
 
-The recorded lectures, slides and programming examples are available from the session [Krylov Solvers and Preconditioning with hands-on examples using Trilinos](https://extremecomputingtraining.anl.gov/sessions/presentation-krylov-solvers-and-preconditioning-with-hands-on-examples-using-trilinos/)
+The recorded lectures, slides and programming examples are available from the session [Krylov Solvers and Preconditioning with hands-on examples using Trilinos](https://extremecomputingtraining.anl.gov/sessions/presentation-krylov-solvers-and-preconditioning-with-hands-on-examples-using-trilinos/).
+
+A direct link to the example programs is [here](https://xsdk-project.github.io/MathPackagesTraining/lessons/krylov_amg/).
 
 ### **WebTrilinos** Portal: Web interface to edit, build, and run C++ code ###
 
