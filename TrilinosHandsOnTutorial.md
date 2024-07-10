@@ -12,7 +12,7 @@
 Presently, the most recent tutorial on Trilinos capabilities is from the Summer 2023 ATPESC tutorial.
 
 The slides are [here](https://extremecomputingtraining.anl.gov/wp-content/uploads/sites/96/2023/08/ATPESC-2023-Track-5-Talk-5-GlusaHarper-IterativeLinearSolversAndAlgebraicMultigridWithTrilinosBelosMueLu.pdf).
-The hands-on material is [here](https://xsdk-project.github.io/MathPackagesTraining2023/lessons/krylov_amg_muelu/).
+The hands-on material is [here](https://xsdk-project.github.io/MathPackagesTraining2023/lessons/krylov_amg_muelu/) and uses the `MueLu_Stratimikos.exe` example from [here](https://github.com/trilinos/Trilinos/blob/master/packages/muelu/example/basic/Stratimikos.cpp).
 
 ### **WebTrilinos** Portal: Web interface to edit, build, and run C++ code ###
 
