@@ -9,11 +9,10 @@
 
 ### Argonne Training Program on Extreme-scale Scientific Computing (ATPESC) Tutorial ###
 
-Presently, the most recent tutorial on Trilinos capabilities is from the Summer 2019 ATPESC tutorial.
+Presently, the most recent tutorial on Trilinos capabilities is from the Summer 2023 ATPESC tutorial.
 
-The recorded lectures, slides and programming examples are available from the session [Krylov Solvers and Preconditioning with hands-on examples using Trilinos](https://extremecomputingtraining.anl.gov/sessions/presentation-krylov-solvers-and-preconditioning-with-hands-on-examples-using-trilinos/).
-
-A direct link to the example programs is [here](https://xsdk-project.github.io/MathPackagesTraining/lessons/krylov_amg/).
+The slides are [here](https://extremecomputingtraining.anl.gov/wp-content/uploads/sites/96/2023/08/ATPESC-2023-Track-5-Talk-5-GlusaHarper-IterativeLinearSolversAndAlgebraicMultigridWithTrilinosBelosMueLu.pdf).
+The hands-on material is [here](https://xsdk-project.github.io/MathPackagesTraining2023/lessons/krylov_amg_muelu/).
 
 ### **WebTrilinos** Portal: Web interface to edit, build, and run C++ code ###
 
